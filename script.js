@@ -104,17 +104,19 @@ const instagramPosts = [
 
 const grid = document.querySelector("#instagram-grid");
 
-instagramPosts.slice(0, 6).forEach((post) => {
-  const card = document.createElement("figure");
-  card.className = "photo-card";
-  card.innerHTML = `
-    <a class="photo-wrap" href="${post.url}" target="_blank" rel="noreferrer" aria-label="Instagram에서 ${post.title} 보기">
-      <img src="${post.image}" alt="${post.alt}" loading="lazy">
-    </a>
-    <figcaption><span>${post.title}</span><span>${post.date}</span></figcaption>
-  `;
-  grid.appendChild(card);
-});
+if (grid) {
+  instagramPosts.slice(0, 6).forEach((post) => {
+    const card = document.createElement("figure");
+    card.className = "photo-card";
+    card.innerHTML = `
+      <a class="photo-wrap" href="${post.url}" target="_blank" rel="noreferrer" aria-label="Instagram에서 ${post.title} 보기">
+        <img src="${post.image}" alt="${post.alt}" loading="lazy">
+      </a>
+      <figcaption><span>${post.title}</span><span>${post.date}</span></figcaption>
+    `;
+    grid.appendChild(card);
+  });
+}
 
 const alignAboutCopy = () => {
   const anchor = document.querySelector("#memory-anchor");

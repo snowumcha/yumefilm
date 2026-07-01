@@ -12,13 +12,26 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="홈으로">YU.ME FILM<span>®</span></a>
-    <nav aria-label="주요 메뉴">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+    <a class="wordmark" href="./index.html" aria-label="YUME FILM 홈으로">YUME FILM<span>®</span></a>
+    <nav class="main-nav" aria-label="계정별 페이지">
+      <a class="active" href="./index.html">Snap</a>
+      <a href="./baseball.html">Baseball</a>
+      <a href="./cosplay.html">Cosplay</a>
     </nav>
-    <a class="instagram-link" href="https://www.instagram.com/yu.me_film/" target="_blank" rel="noreferrer">@yu.me_film ↗</a>
+    <details class="social-menu">
+      <summary>Socials +</summary>
+      <div class="social-panel">
+        <a href="https://www.instagram.com/yu.me_film/" target="_blank" rel="noreferrer">
+          <small>Snap · Instagram</small><span>@yu.me_film ↗</span>
+        </a>
+        <a href="https://www.instagram.com/snoow_um/" target="_blank" rel="noreferrer">
+          <small>Baseball · Instagram</small><span>@snoow_um ↗</span>
+        </a>
+        <a href="https://x.com/snow_um" target="_blank" rel="noreferrer">
+          <small>Cosplay · X</small><span>@snow_um ↗</span>
+        </a>
+      </div>
+    </details>
   </header>
 
   <main id="top">
@@ -38,6 +51,45 @@
         <figcaption>Portrait study / 01</figcaption>
       </figure>
       <a class="scroll-cue" href="#work">Scroll to explore <span>↓</span></a>
+    </section>
+
+    <section class="accounts" aria-labelledby="accounts-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Explore the archive</p>
+          <h2 id="accounts-title">Three ways<br>of seeing.</h2>
+        </div>
+        <p>하나의 시선, 서로 다른 세 가지 이야기</p>
+      </div>
+      <div class="account-grid">
+        <a class="account-card account-card-snap" href="./index.html">
+          <span class="account-number">01</span>
+          <div>
+            <small>YUME FILM</small>
+            <h3>Portrait Snap</h3>
+            <p>자연광과 계절감을 담은 인물 스냅</p>
+          </div>
+          <span class="account-arrow">↗</span>
+        </a>
+        <a class="account-card account-card-baseball" href="./baseball.html">
+          <span class="account-number">02</span>
+          <div>
+            <small>snoow_um</small>
+            <h3>Baseball Photo</h3>
+            <p>경기장의 에너지와 순간을 담은 야구 사진</p>
+          </div>
+          <span class="account-arrow">↗</span>
+        </a>
+        <a class="account-card account-card-cosplay" href="./cosplay.html">
+          <span class="account-number">03</span>
+          <div>
+            <small>snow_um</small>
+            <h3>Cosplay Photo</h3>
+            <p>캐릭터의 분위기와 색감을 담은 코스프레 사진</p>
+          </div>
+          <span class="account-arrow">↗</span>
+        </a>
+      </div>
     </section>
 
     <section class="work" id="work" aria-labelledby="work-title">
@@ -63,8 +115,19 @@
       </div>
     </section>
 
+    <section class="account-section" id="account" aria-labelledby="snap-account-title">
+      <p class="eyebrow">03 / Account</p>
+      <div class="account-feature">
+        <div>
+          <small>Portrait & travel archive · Instagram</small>
+          <h2 id="snap-account-title">@yu.me_film</h2>
+        </div>
+        <a href="https://www.instagram.com/yu.me_film/" target="_blank" rel="noreferrer">Instagram에서 보기 <span>↗</span></a>
+      </div>
+    </section>
+
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <p class="eyebrow">03 / Get in touch</p>
+      <p class="eyebrow">04 / Get in touch</p>
       <h2 id="contact-title">Have a story<br>to tell?</h2>
       <p class="contact-intro">촬영 문의와 협업 제안은 편한 방법으로 남겨주세요.</p>
       <div class="contact-list">
